@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeroFior Solutions</title>
+<meta name="description" content="AI literacy workshops and web design and hosting in Moncton, New Brunswick.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1b1233;--violet:#4a2f7a;--lilac:#c9b6f2;--spore:#ffcf5c;--paper:#fbfaff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;background:var(--paper);color:var(--night)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(2.8rem,8vw,6.5rem)}
+h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1.5rem}
+h3{font-size:1.6rem}
+a{color:inherit}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;padding:1.5rem 6vw;color:var(--paper)}
+header b{margin-right:auto;font:600 1.4rem Fraunces,serif}
+header a{text-decoration:none}
+button{font:inherit;cursor:pointer}
+#lang{background:none;border:1px solid var(--lilac);color:inherit;border-radius:2rem;padding:.2rem .9rem}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:8rem 6vw 10vh;background:var(--night);color:var(--paper);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:relative;max-width:56rem}
+.hero p{font-size:1.25rem;max-width:34rem;margin:1.5rem 0 2rem;color:var(--lilac)}
+.btn{display:inline-block;background:var(--spore);color:var(--night);border:0;border-radius:2rem;padding:.85rem 1.7rem;font-weight:700;text-decoration:none}
+section{padding:6rem 6vw}
+.intro{max-width:60rem;font-size:1.3rem}
+.service{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;padding:2.5rem 0;border-top:1px solid var(--lilac)}
+.steps{background:var(--violet);color:var(--paper)}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:3rem;padding-left:1.2rem}
+li::marker{color:var(--spore);font-weight:700}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem;align-items:center}
+/* Replace with your photo: background:url(photo.jpg) center/cover */
+.photo{aspect-ratio:4/5;border-radius:50% 50% 1rem 1rem;background:linear-gradient(160deg,var(--lilac),var(--violet))}
+.contact{background:var(--night);color:var(--paper)}
+form{display:grid;gap:1rem;max-width:34rem}
+input,textarea{width:100%;font:inherit;padding:.7rem;border-radius:.5rem;border:0;margin-top:.3rem}
+footer{padding:2rem 6vw;font-size:.9rem}
+:focus-visible{outline:3px solid var(--spore);outline-offset:3px}
+@media(max-width:750px){.service,.about{grid-template-columns:1fr}header b{width:100%}}
+</style>
+</head>
+<body>
+<header>
+ <b>NeroFior Solutions</b>
+ <a href="#services" data-fr="Services">Services</a>
+ <a href="#about" data-fr="À propos">About</a>
+ <a href="#contact" data-fr="Contact">Contact</a>
+ <button id="lang" type="button">Français</button>
+</header>
+<main>
+<div class="hero">
+ <canvas aria-hidden="true"></canvas>
+ <div>
+  <h1 data-fr="Les solutions, en clair">Solutions that makes sense</h1>
+  <p data-fr="Ateliers en littératie de l’IA et webdesign et l'hébergement de sites Web pour les petites entreprises, de Moncton à Vancouver.">AI literacy workshops and website design and hosting for small businesses, from Moncton to Vancouver.</p>
+  <a class="btn" href="#contact" data-fr="Parlons-en">Start a conversation</a>
+ </div>
+</div>
+<section class="intro">
+ <h2 data-fr="Des liens qui font grandir">Connections that help you grow</h2>
+ <p data-fr="Comme le mycélium, les bonnes solutions relient les gens et les idées. NeroFior Solutions vous aide à comprendre les outils numériques et à les utiliser avec confiance, en français et en anglais.">Like mycelium, good solutions connect people and ideas. NeroFior Solutions helps you understand digital tools and use them with confidence, in English and French.</p>
+</section>
+<section id="services">
+ <article class="service">
+  <h3 data-fr="Ateliers sur l’IA">AI workshops</h3>
+  <p data-fr="Des séances pratiques pour les femmes et les filles : ce qu’est l’IA, ses limites et comment bien l’utiliser.">Hands-on sessions for women and girls: what AI is, where it fails and how to use it well.</p>
+ </article>
+ <article class="service">
+  <h3 data-fr="Sites Web">Websites</h3>
+  <p data-fr="Des sites clairs pour les petites entreprises, conçus et hébergés pour vous.">Clear sites for small businesses, designed and hosted for you.</p>
+ </article>
+ <article class="service">
+  <h3 data-fr="Innovation durable">Sustainable innovation</h3>
+  <p data-fr="Nous explorons des possibilités de parternariats d’affaires durables centrées sur l'âme communauraire du Nouveau-Brunswick à la Colombie Britannique, le Mexique et les Pays-Bas.">We’re exploring sustainable, community-based business partnership opportunities in New Brunswick, Ontario, British Columbia, Mexico, and the Netherlands.</p>
+ </article>
+</section>
+<section class="steps">
+ <h2 data-fr="Comment ça se passe">How we work together</h2>
+ <ol>
+  <li data-fr="Une courte conversation sur vos besoins.">A short conversation about what you need.</li>
+  <li data-fr="Un plan clair, avec la portée, la chronologie et le prix.">A clear plan with scope, timeline and price.</li>
+  <li data-fr="La réalisation, puis un suivi et un support post-livraison.">Delivery, followed by check-in and post-delivery support.</li>
+ </ol>
+</section>
+<section id="about" class="about">
+ <div class="photo" role="presentation"></div>
+ <div>
+  <h2 data-fr="À propos">About</h2>
+  <p data-fr="NeroFior Solutions est une entreprise d'origine mixte - de l'océan Atlantique à l'océean Pacifique  - qui mise sur des solutions promouvant le langage simple et un apprentissage pratique.">NeroFior Solutions has mixed origins spanning from the Atlanntic to the Pacific Oceaans, honouring simple, effective solutions built keeping plain language and practical learning front of mind.</p>
+ </div>
+</section>
+<section id="contact" class="contact">
+ <h2 data-fr="Écrivez-nous">Get in touch</h2>
+ <form name="contact" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="contact">
+  <label><span data-fr="Nom">Name</span><input name="name" autocomplete="name" required></label>
+  <label><span data-fr="Courriel">Email</span><input type="email" name="email" autocomplete="email" required></label>
+  <label><span data-fr="Message">Message</span><textarea name="message" rows="4" required></textarea></label>
+  <button class="btn" data-fr="Envoyer le message">Send message</button>
+ </form>
+</section>
+</main>
+<footer>© <span id="year"></span> NeroFior Solutions, Canada</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+const items=[...document.querySelectorAll('[data-fr]')];
+items.forEach(e=>e.dataset.en=e.textContent);
+const btn=document.getElementById('lang');
+btn.onclick=()=>{
+ const lang=document.documentElement.lang==='en'?'fr':'en';
+ document.documentElement.lang=lang;
+ items.forEach(e=>e.textContent=e.dataset[lang]);
+ btn.textContent=lang==='en'?'Français':'English';
+};
+
+const c=document.querySelector('canvas'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w,h,pts,mouse={x:-999,y:-999};
+function size(){
+ w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;
+ pts=Array.from({length:Math.min(90,w/14|0)},()=>({x:Math.random()*w,y:Math.random()*h,dx:Math.random()*.3-.15,dy:Math.random()*.3-.15}));
+}
+function line(a,b,max,color){
+ const d=Math.hypot(a.x-b.x,a.y-b.y);
+ if(d>max)return;
+ x.globalAlpha=1-d/max;x.strokeStyle=color;
+ x.beginPath();x.moveTo(a.x,a.y);
+ x.quadraticCurveTo((a.x+b.x)/2+d*.15,(a.y+b.y)/2,b.x,b.y);x.stroke();
+}
+function draw(){
+ x.clearRect(0,0,w,h);
+ pts.forEach((p,i)=>{
+  if(!still){p.x+=p.dx;p.y+=p.dy;if(p.x<0||p.x>w)p.dx*=-1;if(p.y<0||p.y>h)p.dy*=-1;}
+  for(let j=i+1;j<pts.length;j++)line(p,pts[j],130,'#8c6fd1');
+  line(p,mouse,200,'#ffcf5c');
+  x.globalAlpha=1;x.fillStyle='#c9b6f2';x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();
+ });
+ if(!still)requestAnimationFrame(draw);
+}
+c.parentElement.onpointermove=e=>{const r=c.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};};
+addEventListener('resize',()=>{size();if(still)draw();});
+size();draw();
+</script>
+</body>
+</html>
